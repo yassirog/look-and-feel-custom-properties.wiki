@@ -24,3 +24,5 @@ Dit is mijn darktheme code:
       color: var(--primary-100)
     }
   }
+
+Dit is mijn root code:
