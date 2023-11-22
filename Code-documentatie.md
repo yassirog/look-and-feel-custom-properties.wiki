@@ -71,6 +71,7 @@ Dit is mijn root code:
     --primary-300: darkgrey;
 ```
 Variabeles voor alles wat ik meerdere keren gebruik.
+Ik heb variabelen een nummer gegeven (begint vanaf 100), zodat je een indicatie hebt van hoe dik/donker iets is.
 
 ## Light theme:
 ![image](https://github.com/yassirog/look-and-feel-custom-properties/assets/144006281/a246c48a-e599-47b9-9e1d-136b8bbc0af2)
