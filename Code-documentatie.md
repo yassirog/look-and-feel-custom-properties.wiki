@@ -73,6 +73,9 @@ Dit is mijn darktheme code:
 ```
 Zoals je ziet heb ik alles een variabele gegeven in de darktheme.
 
+Tijdens het schrijven van mijn documentatie heb ik feedback gekregen van Sanne dit was een betere manier om mijn darktheme query te schrijven:
+![image](https://github.com/yassirog/look-and-feel-custom-properties/assets/144006281/d0102b4b-f515-4cd7-b678-4a5b7205244a)
+
 
 ## Light theme:
 ![image](https://github.com/yassirog/look-and-feel-custom-properties/assets/144006281/a246c48a-e599-47b9-9e1d-136b8bbc0af2)
