@@ -14,7 +14,7 @@ Dit is mijn darktheme code:
     h2 {
       color: var(--primary-100);
     }
-```
+
 
     .nav-list .nav-item a {
       color: var(--primary-100);
@@ -25,5 +25,6 @@ Dit is mijn darktheme code:
       color: var(--primary-100)
     }
   }
+``
 
 Dit is mijn root code:
