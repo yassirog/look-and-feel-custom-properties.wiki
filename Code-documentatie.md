@@ -1,7 +1,7 @@
 ## Dark thema
 Ik ben begonnen met het maken van een dark thema. Hiervoor heb ik een media query gemaakt, hierin classes verandert qua kleuren. 
 
-`
+```
  @media (prefers-color-scheme: dark) {
     .right-article {
       background-color: var(--primary-200);
@@ -20,4 +20,4 @@ Ik ben begonnen met het maken van een dark thema. Hiervoor heb ik een media quer
       background-color: var(--primary-300);
       color: var(--primary-100)
     }
-  }`
+  }```
