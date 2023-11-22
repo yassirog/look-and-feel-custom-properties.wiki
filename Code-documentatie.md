@@ -76,3 +76,4 @@ Variabeles voor alles wat ik meerdere keren gebruik.
 ![image](https://github.com/yassirog/look-and-feel-custom-properties/assets/144006281/a246c48a-e599-47b9-9e1d-136b8bbc0af2)
 
 ## Dark theme:
+![image](https://github.com/yassirog/look-and-feel-custom-properties/assets/144006281/b1206cdc-149a-4772-99b3-aca025392c5c)
