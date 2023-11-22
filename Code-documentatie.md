@@ -20,4 +20,4 @@ Ik ben begonnen met het maken van een dark thema. Hiervoor heb ik een media quer
       background-color: var(--primary-300);
       color: var(--primary-100)
     }
-  }```
+  }
